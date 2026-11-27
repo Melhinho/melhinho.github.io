@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Como o MelhoBolso usa e protege seus dados pessoais.">
+  <link rel="canonical" href="https://melhinho.github.io/privacidade/">
+  <meta name="theme-color" content="#0c121b">
+  <title>Política de Privacidade · MelhoBolso</title>
+  <link rel="icon" href="../assets/melhobolso.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html"><img src="../assets/melhobolso.png" width="34" height="34" alt="">Melho<span>Bolso</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="../index.html">Início</a>
+        <a href="../termos/index.html">Termos de Uso</a>
+        <a href="./index.html" aria-current="page">Privacidade</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap legal" id="conteudo">
+    <header class="legal-heading">
+      <h1>Política de Privacidade</h1>
+      <p>Saiba quais dados o MelhoBolso usa, onde eles ficam e como exercer seus direitos.</p>
+      <dl class="legal-meta">
+        <div><dt>Vigência</dt><dd><time datetime="2026-11-26">26 de novembro de 2026</time></dd></div>
+        <div><dt>Responsável pelo tratamento</dt><dd>Airton Ferreira</dd></div>
+        <div><dt>Contato de privacidade</dt><dd><a href="mailto:pub.melhos80@gmail.com">pub.melhos80@gmail.com</a></dd></div>
+      </dl>
+    </header>
+    <div class="legal-body">
+      <nav class="contents" aria-label="Nesta página">
+        <strong>Nesta página</strong>
+        <a href="#dados">Dados e finalidades</a>
+        <a href="#provedores">Provedores e transferências</a>
+        <a href="#seguranca">Segurança e retenção</a>
+        <a href="#controles">Como controlar seus dados</a>
+        <a href="#direitos">Seus direitos</a>
+      </nav>
+      <article class="legal-text">
+        <section id="dados">
+          <h2>Dados e finalidades</h2>
+          <dl class="data-list">
+            <div><dt>Registros financeiros</dt><dd>Contas, lançamentos, cartões e demais registros são mantidos na base local do aplicativo. Quando você autoriza o backup com Google, o MelhoBolso envia uma cópia criptografada para a área reservada ao app no seu Drive. O aplicativo normalmente mantém as duas cópias mais recentes.</dd></div>
+            <div><dt>Login com Google</dt><dd>Usamos nome, e-mail e identificadores da conta para autenticar você e associar seus dados à conta correta. O Supabase fornece a autenticação e guarda, de forma criptografada, a chave usada para recuperar suas cópias. Seu histórico financeiro fica na base local e, quando há backup, na cópia criptografada do Drive.</dd></div>
+            <div><dt>Captura de notificações</dt><dd>Se você conceder a permissão no Android e ativar o recurso, o aplicativo analisa notificações das fontes habilitadas para sugerir lançamentos. As informações aproveitadas, como valor e data, podem fazer parte da base local e da cópia criptografada. Você pode desativar o recurso nas configurações.</dd></div>
+            <div><dt>Feedback privado</dt><dd>Você pode enviar uma avaliação sem fazer login. O Supabase recebe a nota, o comentário opcional, a versão do aplicativo, um identificador do envio, a data de recebimento e a informação de que a avaliação veio da tela Sobre ou do convite no app. Usamos esses dados para entender a experiência de uso. Para evitar envios em excesso, usamos o endereço IP da conexão para gerar um identificador e manter contadores temporários no Upstash.</dd></div>
+            <div><dt>Consultas de mercado</dt><dd>Recursos de investimentos e índices consultam serviços externos para exibir informações públicas, como cotações e taxas de referência.</dd></div>
+            <div><dt>Atendimento</dt><dd>Se você entrar em contato, usamos o endereço de e-mail e as informações da mensagem para analisar e responder ao pedido.</dd></div>
+          </dl>
+        </section>
+        <section id="provedores">
+          <h2>Provedores e transferências internacionais</h2>
+          <p>A autorização do Google Drive é limitada à área reservada ao MelhoBolso. Ela permite criar, consultar e excluir cópias do aplicativo. Usamos os dados recebidos das APIs do Google para login, backup e restauração e seguimos os requisitos de Uso Limitado da <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>.</p>
+          <p>O Supabase processa os dados de autenticação, recuperação de backups e avaliações na região leste dos Estados Unidos. O Upstash processa os contadores temporários usados contra abuso no envio de avaliações, também na região leste dos Estados Unidos. O Google e o GitHub podem operar seus serviços a partir de outros países.</p>
+          <p>O Google fornece o login e o armazenamento das cópias criptografadas. O GitHub Pages hospeda este site e <a href="https://docs.github.com/pt/pages/getting-started-with-github-pages/what-is-github-pages#coleta-de-dados">registra o endereço IP dos visitantes para fins de segurança</a>. Para informações sobre o compartilhamento e as transferências internacionais, escreva ao contato de privacidade.</p>
+        </section>
+        <section id="seguranca">
+          <h2>Segurança e retenção</h2>
+          <p>O app criptografa as cópias financeiras antes de enviá-las ao Drive. Os dados de sessão do app usam armazenamento protegido pelo Android. O serviço de recuperação exige uma sessão autenticada para entregar a chave associada à conta.</p>
+          <p>Os dados da conta e a chave de recuperação são mantidos enquanto necessários para autenticação e restauração.</p>
+          <p><strong>Feedback.</strong> As avaliações ficam na base de feedback por 90 dias a partir do envio e são excluídas na próxima execução da rotina de limpeza. O prazo se aplica à nota e aos demais dados do envio, incluindo o comentário, quando houver.</p>
+        </section>
+        <section id="controles">
+          <h2>Como controlar seus dados</h2>
+          <dl class="data-list">
+            <div><dt>Exportar seus registros</dt><dd>No MelhoBolso, abra <strong>Configurações → Conta e dados → Importar dados e exportar relatórios</strong>. Você pode exportar a base em JSON para restaurar em outro momento ou gerar um relatório em CSV.</dd></div>
+            <div><dt>Sair no aparelho</dt><dd>Em <strong>Configurações → Conta e dados → Sair da conta</strong>, o aplicativo encerra a sessão e remove os registros daquela conta da base local. As cópias já salvas permanecem no Drive.</dd></div>
+            <div><dt>Revogar a permissão do Google</dt><dd>Nas <a href="https://support.google.com/accounts/answer/13533235?hl=pt-br">configurações de conexões da Conta Google</a>, selecione MelhoBolso e remova o acesso. Para voltar a salvar ou restaurar cópias pelo aplicativo, será preciso autorizar o acesso novamente.</dd></div>
+            <div><dt>Apagar as cópias do Drive</dt><dd>Abra <strong>Google Drive → Configurações → Gerenciar aplicativos</strong> e selecione a opção de excluir os dados ocultos do MelhoBolso. Esse passo remove os arquivos que serviriam para restaurar o histórico pelo Drive. Veja a <a href="https://support.google.com/drive/answer/6374270?hl=pt-BR">ajuda do Google Drive</a>.</dd></div>
+            <div><dt>Pedir o encerramento da conta</dt><dd>Envie a solicitação ao contato de privacidade desta página, de preferência pelo e-mail associado à conta. Podemos confirmar a titularidade antes de excluir a conta do MelhoBolso e sua chave de recuperação, observadas as hipóteses legais de conservação. Para remover as cópias que ficam no seu Drive, siga as etapas de exclusão dos dados ocultos acima.</dd></div>
+          </dl>
+        </section>
+        <section id="direitos">
+          <h2>Seus direitos</h2>
+          <p>Pelo contato de privacidade, você pode pedir confirmação de tratamento, acesso, correção, informações sobre compartilhamento, portabilidade, bloqueio, anonimização ou exclusão de dados, nas hipóteses previstas em lei. Quando o tratamento se basear em consentimento, você pode solicitar sua revogação. Você também pode exercer os demais direitos do <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm#art18">art. 18 da LGPD</a> e peticionar à ANPD nos termos da lei.</p>
+        </section>
+        <p class="legal-related"><a href="../termos/index.html">Ler os Termos de Uso</a></p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../index.html"><img src="../assets/melhobolso.png" width="28" height="28" alt="">Melho<span>Bolso</span></a>
+      <nav aria-label="Rodapé"><a href="../termos/index.html">Termos de Uso</a><a href="./index.html">Política de Privacidade</a></nav>
+      <small><a href="mailto:pub.melhos80@gmail.com">Contato</a></small>
+    </div>
+  </footer>
+</body>
+</html>
