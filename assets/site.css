@@ -172,3 +172,22 @@ p { margin: 0; }
   .resource-list article { padding-inline: 0; }
   .resource-list article + article { border-inline-start: 0; border-top: 1px solid var(--line); }
 }
+
+.download-page { min-height: 65vh; }
+.download-status {
+  display: grid;
+  gap: 1rem;
+  max-width: 48rem;
+  margin: clamp(1.5rem, 4vw, 2.5rem) auto 0;
+  padding: clamp(1.4rem, 4vw, 2.5rem);
+  border: 1px solid #2a4355;
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, #142538, #111b29 72%);
+}
+.download-status-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.download-status h2 { font-size: clamp(1.35rem, 3vw, 1.8rem); letter-spacing: -.035em; }
+.download-status p { max-width: 39rem; color: var(--muted); }
+.download-label { color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+.download-badge { padding: .25rem .65rem; border: 1px solid #354661; border-radius: 999px; color: var(--muted); font-size: .82rem; font-weight: 650; }
+.button-disabled { width: fit-content; border-color: #354661; background: #202c3b; color: #9aa8bb; cursor: not-allowed; }
+.download-note { max-width: 48rem; margin: 1.25rem auto 0; color: var(--muted); font-size: .92rem; }
